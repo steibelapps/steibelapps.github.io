@@ -4,7 +4,7 @@
   python3 tools/queue.py              list what is queued and when each goes up
   python3 tools/queue.py add FILE     put a draft (from _drafts/) at the end of its app's line
 
-Weeks alternate from November 22, 2026: Daily Brief, then Periodic, then Daily Brief...
+Weeks alternate from December 13, 2026 (Daily Brief), then Periodic, then Daily Brief...
 A post says which app it is about with "app: daily-brief" or "app: periodic" in its front
 matter (default daily-brief), and goes to the next free Sunday of that app's weeks.
   python3 tools/queue.py next         show the next post in line
@@ -24,7 +24,7 @@ def queued():
             out.append((dt.date.fromisoformat(m.group(1)), f, title.group(1) if title else m.group(2)))
     return out
 
-START = dt.date(2026, 11, 22)   # a Daily Brief week; the next Sunday is Periodic's
+START = dt.date(2026, 12, 13)   # a Daily Brief week; the next Sunday is Periodic's (moved from Nov 22 on 11 Dec 2026, Joe: Dec 13 Daily Brief, then alternate)
 
 def app_of_week(d):
     return "daily-brief" if ((d - START).days // 7) % 2 == 0 else "periodic"
