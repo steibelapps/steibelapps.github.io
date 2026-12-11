@@ -39,7 +39,7 @@ It's also why the app is US-only for now. It isn't a flag-waving thing. The free
 
 I've always loved astronomy. So I asked: could the app tell me Venus or Jupiter is out tonight? Claude said all of it can be calculated right on the phone. That's when we went hog wild.
 
-The first version had the planets you can see with your own eyes, the Moon and the Sun. That's where the catalog cards started, before there was a catalog. I was also building a space game at the time, with real orbits, so I asked, why not add the whole solar system? So we did.
+The first version had the planets you can see with your own eyes, the Moon and the Sun. That's where the catalog cards started, before there was a catalog. Around the same time I started building a space game, and I wanted it to have the whole solar system too. The app got all of it as well.
 
 The pictures were awful. Each planet started as a colored dot. When I asked for more detail, Earth became a blue dot with a few green dots on it. Wow, that was terrible. We kept refining them, but I left them alone for a while, because I cared more about the facts: how big each one is, how long its year lasts, the poster-on-the-wall stuff like the highest mountain, the most water, the shortest day. I was tickled pink. Finally, I had a way to share my love of space.
 

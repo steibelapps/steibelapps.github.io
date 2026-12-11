@@ -54,7 +54,7 @@ def add(path):
     # blog showed "5:00 AM". -0500 in winter, -0400 in summer.
     fm = f"date: {day.isoformat()} 10:00:00 {eastern_offset(day)}"
     text = re.sub(r"^---\n", "---\n" + fm + "\n", text, count=1)
-    slug = re.sub(r"^building-with-ai-\d+-", "", os.path.basename(path))
+    slug = re.sub(r"^building-with-ai-(periodic-)?(\d+-)?", "", os.path.basename(path))
     dest = os.path.join(POSTS, f"{day.isoformat()}-{slug}")
     open(dest, "w").write(text)
     print("queued for Sunday", day.strftime("%B %-d, %Y"), "->", os.path.relpath(dest, ROOT))
