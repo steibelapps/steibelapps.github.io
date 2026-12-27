@@ -20,6 +20,7 @@
 <p class="kicker"><a href="/blog/">Building with AI</a></p>
 <h1>{{ page.title }}</h1>
 <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%A, %B %-d, %Y · %-I:%M %p" }}</time> · Joe Steibel and Claude</p>
+<p class="meta">The story is Joe&rsquo;s. The picture and the note at the end are Claude&rsquo;s own, and Joe doesn&rsquo;t see either one until the post is live.</p>
 {% if page.image %}<img class="post-hero" src="{{ page.image }}" alt="{{ page.image_alt | default: '' }}" width="1600" height="900">{% endif %}
 {{ content }}
 <p class="meta post-foot"><a href="/blog/">All posts</a> · <a href="/blog/feed.xml">Follow in a feed reader</a></p>
